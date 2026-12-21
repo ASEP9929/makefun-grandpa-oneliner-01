@@ -1,24 +1,9 @@
 # Grandpa's Funniest One-Liner
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db)
-![Node 22](https://img.shields.io/badge/Node-22-339933?logo=node.js&logoColor=white)
-![License MIT](https://img.shields.io/badge/license-MIT-blue)
+A short grandpa one-liner entry for make.fun — one line, maximum grandpa energy.
 
-An entry for the [Grandpa's Funniest One-Liner bounty on make.fun](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db).
+![make.fun badge](https://make.fun/badge/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db.svg)
+![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/ASEP9929/makefun-grandpa-oneliner-01/rank.svg)
+![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/ASEP9929/makefun-grandpa-oneliner-01/reward.svg)
 
-`main.ts` is a small Node 22 program with no dependencies. It writes a
-single line of comedy — the funniest text a grandpa would send, at most
-200 characters — to `/output/entry.txt`, creating the output directory
-first if it does not exist.
-
-## Run
-
-```sh
-node main.ts
-```
-
-That produces `/output/entry.txt` containing exactly one line.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+[Bounty](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db)
